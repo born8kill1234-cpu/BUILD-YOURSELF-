@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "BUILD YOURSELF",
+  "short_name": "BUILD YOURSELF",
+  "description": "Your personal development system.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B0712",
+  "theme_color": "#0B0712",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
